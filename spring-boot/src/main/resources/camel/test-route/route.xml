@@ -1,0 +1,5 @@
+<route>
+    <from uri="scheduler://foo?delay=60000"/>
+    <to uri="log:foo"/>
+    <to uri="mock:result"/>
+</route>
